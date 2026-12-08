@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HERHEALTH, platform edukasi kesehatan perempuan.">
+    <title>Articles | HERHEALTH</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <a href="index.html" aria-label="HERHEALTH Home"><strong>HERHEALTH</strong></a>
+    <p>Understand Your Body, Care for Yourself.</p>
+    <nav aria-label="Navigasi utama">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="health.html">Women's Health</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="self-care.html">Daily Self-Care</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section aria-labelledby="articles-title" class="hero-bg">
+        <p>THE HERHEALTH JOURNAL</p>
+        <h1 id="articles-title">Articles &amp; Insights</h1>
+        <p>Bacaan ringan untuk membantu kamu memahami tubuh, kesehatan, dan keseharianmu.</p>
+    </section>
+    <section aria-label="Filter Kategori Artikel">
+        <h2>Explore by Category</h2>
+        <label for="article-search">Cari artikel</label>
+        <input type="search" id="article-search" placeholder="Ketik topik yang ingin dicari...">
+        <div class="article-filters" aria-label="Pilihan kategori artikel">
+            <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-button" data-filter="menstrual" aria-pressed="false">Menstrual Health</button>
+            <button type="button" class="filter-button" data-filter="reproductive" aria-pressed="false">Reproductive Health</button>
+            <button type="button" class="filter-button" data-filter="mental" aria-pressed="false">Mental Health</button>
+            <button type="button" class="filter-button" data-filter="lifestyle" aria-pressed="false">Nutrition &amp; Lifestyle</button>
+            <button type="button" class="filter-button" data-filter="personal" aria-pressed="false">Personal Care</button>
+        </div>
+        <p id="article-result-count" class="interaction-status" aria-live="polite"></p>
+    </section>
+    <section aria-label="Daftar Artikel Edukasi">
+        <article id="menstrual-article" data-category="menstrual" class="article-card"><p>MENSTRUAL HEALTH</p><h2>Mengenal Siklus Menstruasi</h2><p>Memahami tahapan siklus menstruasi dan mengenali variasi yang dapat terjadi pada setiap orang.</p><p><small>Topik edukasi • 5 menit membaca</small></p><a href="https://www.alodokter.com/yang-terjadi-selama-siklus-menstruasi" target="_blank" rel="noopener noreferrer">Baca di sumber asli</a></article>
+        <article id="reproductive-article" data-category="reproductive" class="article-card"><p>REPRODUCTIVE HEALTH</p><h2>Merawat Kesehatan Reproduksi Sehari-hari</h2><p>Hal-hal mendasar yang perlu diketahui untuk menjaga kebersihan dan kesehatan reproduksi.</p><p><small>Topik edukasi • 4 menit membaca</small></p><a href="https://www.halodoc.com/artikel/tips-mudah-cara-menjaga-kesehatan-reproduksi-sehari-hari?srsltid=AY6E961DCUVUYOMHT4X6fChr3P_0EjxMoB5XiCuDxy_HVF4AxitmOZcY" target="_blank" rel="noopener noreferrer">Baca di sumber asli</a></article>
+        <article id="mental-article" data-category="mental" class="article-card"><p>MENTAL HEALTH</p><h2>Mengapa Kesehatan Mental Perlu Diperhatikan?</h2><p>Mengenali emosi, memahami stres, dan mengetahui kapan perlu mencari dukungan.</p><p><small>Topik edukasi • 6 menit membaca</small></p><a href="https://www.alodokter.com/cari-tahu-informasi-seputar-kesehatan-mental-di-sini" target="_blank" rel="noopener noreferrer">Baca di sumber asli</a></article>
+        <article id="lifestyle-article" data-category="lifestyle" class="article-card"><p>NUTRITION &amp; LIFESTYLE</p><h2>Membangun Kebiasaan Sehat Tanpa Terburu-buru</h2><p>Langkah sederhana dan realistis untuk mendukung kesejahteraan sehari-hari.</p><p><small>Topik edukasi • 5 menit membaca</small></p><a href="https://www.parkwaycancercentre.com/id/idn/news-events/news-articles/news-articles-details/easy-ways-to-build-healthier-daily-habits" target="_blank" rel="noopener noreferrer">Baca di sumber asli</a></article>
+        <article id="personal-care-article" data-category="personal" class="article-card"><p>PERSONAL CARE</p><h2>Memahami Kebersihan dan Perawatan Diri</h2><p>Mengenal kebiasaan perawatan diri yang aman dan sesuai kebutuhan.</p><p><small>Topik edukasi • 4 menit membaca</small></p><a href="https://www.halodoc.com/artikel/personal-hygiene-pengertian-dan-manfaatnya-untuk-kesehatan?srsltid=AY6E963Gm4XgMPdFZJo-xeZeXoWVRyEZhCLRJ_1V6H9K_33WVRkx0vXf" target="_blank" rel="noopener noreferrer">Baca di sumber asli</a></article>
+    </section>
+    <aside aria-label="Disclaimer kesehatan">
+    <h2>Health Disclaimer</h2>
+    <p>Konten HERHEALTH bertujuan untuk edukasi dan bukan pengganti diagnosis, pemeriksaan, atau konsultasi dengan tenaga kesehatan profesional. Jika memiliki keluhan atau pertanyaan kesehatan, konsultasikan dengan tenaga kesehatan tepercaya.</p>
+</aside>
+</main>
+<footer>
+    <h2>HERHEALTH</h2>
+    <p>Understand Your Body, Care for Yourself.</p>
+    <p>Platform edukasi kesehatan perempuan yang informatif, ramah, dan mudah dipahami.</p>
+    <nav aria-label="Navigasi footer">
+        <a href="about.html">About Us</a> |
+        <a href="health.html">Women's Health</a> |
+        <a href="articles.html">Articles</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+    <p><small>&copy; 2026 HERHEALTH. All Rights Reserved.</small></p>
+</footer>
+</body>
+</html>
